@@ -1,0 +1,8 @@
+{
+  "name": "Slackr",
+  "description": "The personal accountability lock system that forces you to exercise to regain access. No pushups, no phone.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

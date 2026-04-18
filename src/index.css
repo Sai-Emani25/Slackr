@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon: #00FF00;
+  --color-slacker-red: #FF0000;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans overflow-hidden;
+  }
+}
+
+.brutalist-border {
+  border: 4px solid white;
+  box-shadow: 8px 8px 0px white;
+}
+
+.brutalist-border-red {
+  border: 4px solid #FF0000;
+  box-shadow: 8px 8px 0px #FF0000;
+}
+
+.brutalist-border-neon {
+  border: 4px solid #00FF00;
+  box-shadow: 8px 8px 0px #00FF00;
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scanline {
+  background: linear-gradient(to bottom, transparent, rgba(0, 255, 0, 0.1), transparent);
+  height: 100px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  animation: scanline 4s linear infinite;
+  pointer-events: none;
+}
